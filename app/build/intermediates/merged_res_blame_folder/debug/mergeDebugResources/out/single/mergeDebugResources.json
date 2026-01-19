@@ -1,0 +1,210 @@
+[
+    {
+        "merged": "com.example.healthcare.app-debug-60:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.healthcare.app-main-62:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_womenbg.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/womenbg.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_heart.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/heart.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_cancer.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/cancer.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/xml_backup_rules.xml.flat",
+        "source": "com.example.healthcare.app-main-62:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_calender.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/calender.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_rp.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/rp.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_kidney.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/kidney.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_thyr.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/thyr.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_vg.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/vg.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_wbg.jpg.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/wbg.jpg"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_hr.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/hr.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_send.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/send.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/font_wel.ttf.flat",
+        "source": "com.example.healthcare.app-main-62:/font/wel.ttf"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_hos.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/hos.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_documents.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/documents.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_dibetes.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/dibetes.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_bginfo.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/bginfo.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_rp1.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/rp1.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_logo.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/logo.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_basic.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/basic.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_first.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/first.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_blg.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/blg.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_doc.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/doc.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_pcod.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/pcod.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_rp2.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/rp2.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_setting.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/setting.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_girl.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/girl.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.healthcare.app-main-62:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_flwore.jpg.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/flwore.jpg"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_whitestuff.jpg.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/whitestuff.jpg"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_gchat.jpg.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/gchat.jpg"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_ai.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/ai.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_cpr.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/cpr.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/font_myf.ttf.flat",
+        "source": "com.example.healthcare.app-main-62:/font/myf.ttf"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_bgim.jpg.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/bgim.jpg"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_weight.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/weight.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_ye.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/ye.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_report.png.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/report.png"
+    },
+    {
+        "merged": "com.example.healthcare.app-debug-60:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.healthcare.app-main-62:/drawable/ic_launcher_foreground.xml"
+    }
+]
